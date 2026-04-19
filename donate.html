@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate | HopeRise Foundation</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav id="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="main">HopeRise</span>
+                <span class="sub">Foundation</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="programs.html">Programs</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="donate.html" class="btn-donate">Donate</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1>Support Our Cause</h1>
+            <p>Every small contribution creates ripples of hope.</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container donate-container">
+            <div class="donate-card">
+                <h2 style="color: #1e293b; margin-bottom: 20px;">Donate Now</h2>
+                <div class="amount-btns">
+                    <button onclick="setAmount(500)">KES 500</button>
+                    <button onclick="setAmount(1000)">KES 1000</button>
+                    <button onclick="setAmount(5000)">KES 5000</button>
+                </div>
+                <form id="mpesa-form">
+                    <input type="number" id="donate-amount" placeholder="Amount (KES)" required>
+                    <input type="tel" id="phone" placeholder="M-Pesa Number (e.g., 0712...)" required>
+                    <button type="submit" class="btn btn-primary w-100">Pay via M-Pesa</button>
+                </form>
+                <div id="payment-status"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-info">
+                <a href="index.html" class="logo">Hope<span>Rise</span></a>
+                <p>&copy; 2023 HopeRise Foundation. All rights reserved.</p>
+            </div>
+            <div class="socials">
+                <a href="#">FB</a> <a href="#">TW</a> <a href="#">IG</a>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

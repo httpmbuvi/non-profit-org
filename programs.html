@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Programs | HopeRise Foundation</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav id="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="main">HopeRise</span>
+                <span class="sub">Foundation</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="programs.html">Programs</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="donate.html" class="btn-donate">Donate</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1>Our Programs</h1>
+            <p>Focused initiatives making a real impact.</p>
+        </div>
+    </header>
+
+    <section class="section container">
+        <div class="search-container">
+            <input type="text" id="project-search" class="search-input" placeholder="Search programs by title...">
+        </div>
+        <div class="grid" id="project-container">
+            <!-- Default Static Content -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=600" alt="Education">
+                <div class="card-content">
+                    <h3>Rural Education</h3>
+                    <p>Providing quality schooling and materials to remote villages.</p>
+                    <button class="btn-text" onclick="showModal({title: 'Rural Education', date: 'Active', image: 'https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=600', content: 'This program targets regions where school attendance is below 40%. We provide uniforms, meals, and books to remove all barriers to entry.'}, 'static', 'rural-edu')">Read More →</button>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1542810634-71277d95dcbb?q=80&w=600" alt="Health">
+                <div class="card-content">
+                    <h3>Clean Water Access</h3>
+                    <p>Building sustainable wells for communities without potable water.</p>
+                    <button class="btn-text" onclick="showModal({title: 'Clean Water Access', date: 'Active', image: 'https://images.unsplash.com/photo-1542810634-71277d95dcbb?q=80&w=600', content: 'Our engineering team works with local geological data to find permanent water tables, building wells that last for generations.'}, 'static', 'water-acc')">Read More →</button>
+                </div>
+            </div>
+            <!-- Dynamic items from localStorage will appear here -->
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-info">
+                <a href="index.html" class="logo">Hope<span>Rise</span></a>
+                <p>&copy; 2023 HopeRise Foundation. All rights reserved.</p>
+            </div>
+            <div class="socials">
+                <a href="#">FB</a>
+                <a href="#">TW</a>
+                <a href="#">IG</a>
+            </div>
+            <div>
+                <a href="admin.html" style="color: #64748b; font-size: 0.8rem;">Admin Login</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTopBtn" title="Go to top">↑</button>
+
+    <!-- Info Modal -->
+    <div id="blog-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <img id="modal-image" src="" alt="Post Image">
+            <div class="modal-body">
+                <small id="modal-date"></small>
+                <h2 id="modal-title"></h2>
+                <div id="modal-text"></div>
+                <div class="modal-messages" id="modal-msg-sec">
+                    <!-- Messages injected by script -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

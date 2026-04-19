@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HopeRise Foundation | Empowering Lives</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <!-- Loader -->
+    <div id="loader">
+        <div class="spinner"></div>
+        <p style="color: white; position: absolute; margin-top: 80px;">HopeRise Foundation</p>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container">
+            <a href="index.html" class="logo" aria-label="HopeRise Foundation Home">
+                <span class="main">HopeRise</span>
+                <span class="sub">Foundation</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="programs.html">Programs</a></li>
+                <li><a href="programs.html#impact">Impact</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="donate.html" class="btn-donate">Donate</a></li>
+            </ul>
+            <div class="menu-toggle">☰</div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="hero-content container">
+            <h1 class="reveal">Empowering Communities.<br><span id="typing-text"></span></h1>
+            <p class="reveal" style="font-size: 1.25rem; margin-bottom: 40px; color: #94a3b8; max-width: 650px;">We are a global collective of change-makers dedicated to breaking the cycle of poverty. Through sustainable development, quality education, and innovative healthcare solutions, we transform vulnerable communities into self-sufficient hubs of hope.</p>
+            <div class="hero-btns reveal">
+                <a href="donate.html" class="btn btn-primary">Donate Now</a>
+                <a href="about.html" class="btn btn-secondary">Get Involved</a>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <p style="font-size: 0.8rem; margin-bottom: 5px;">SCROLL</p>
+            <span>↓</span>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats container">
+        <div class="stat-card">
+            <h3 class="counter" data-target="1200">0</h3>
+            <p>Lives Impacted</p>
+        </div>
+        <div class="stat-card">
+            <h3 class="counter" data-target="800">0</h3>
+            <p>Children Educated</p>
+        </div>
+        <div class="stat-card">
+            <h3 class="counter" data-target="300">0</h3>
+            <p>Families Supported</p>
+        </div>
+    </section>
+
+    <!-- Detailed About Section -->
+    <section id="about" class="section container reveal">
+        <div class="about-grid">
+            <div class="about-text">
+                <h2 style="font-size: 2.5rem; color: white; margin-bottom: 25px;">Who We Are</h2>
+                <p style="margin-bottom: 20px;">Founded on the principle that human dignity is a universal right, HopeRise Foundation operates as a bridge between resources and critical needs. Our approach is not just about temporary relief; it's about building institutional strength within local communities.</p>
+                <p style="margin-bottom: 20px;"><strong>Our Mission:</strong> To provide sustainable resources, vocational training, and primary education to underprivileged regions, fostering a world where every individual has the agency to thrive.</p>
+                <p><strong>Our Vision:</strong> We envision a future free from systemic inequality, where the place of one's birth does not dictate the limit of their potential. Over the next decade, we aim to establish 50 new educational centers across Sub-Saharan Africa and Southeast Asia.</p>
+            </div>
+            <div class="about-img-container">
+                <img src="https://images.unsplash.com/photo-1509059852496-f3822ae057bf?q=80&w=800" class="about-img parallax-img" data-parallax-speed="0.2" alt="Community Work">
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Programs -->
+    <section id="programs" class="section container">
+        <div style="text-align: center; margin-bottom: 60px;">
+            <h2 class="reveal" style="font-size: 2.5rem; color: white;">Strategic Programs</h2>
+            <div class="underline" style="margin: 15px auto;"></div>
+        </div>
+        <div class="grid">
+            <div class="card reveal">
+                <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?q=80&w=600" alt="Education">
+                <div class="card-content">
+                    <h3>Global Literacy Initiative</h3>
+                    <p>We believe education is the ultimate equalizer. Our program builds modern classrooms, provides digital learning tools, and trains local educators to deliver a world-class curriculum in remote areas.</p>
+                    <button class="btn-text" onclick="showModal({title: 'Global Literacy Initiative', date: 'Ongoing', image: 'https://images.unsplash.com/photo-1497633762265-9d179a990aa6?q=80&w=600', content: 'Education is the cornerstone of development. This initiative focuses on building 50 centers over the next decade, providing tablets, high-speed internet, and vocational training to ensure no child is left behind in the digital age.'}, 'static', 'lit-init')">Learn More About Education →</button>
+                </div>
+            </div>
+            <div class="card reveal">
+                <img src="https://images.unsplash.com/photo-1542810634-71277d95dcbb?q=80&w=600" alt="Water">
+                <div class="card-content">
+                    <h3>Clean Water & Health</h3>
+                    <p>Access to clean water is the foundation of health. We engineer solar-powered well systems and provide mobile health clinics that offer life-saving vaccinations and maternal care to thousands annually.</p>
+                    <button class="btn-text" onclick="showModal({title: 'Clean Water & Health', date: 'Ongoing', image: 'https://images.unsplash.com/photo-1542810634-71277d95dcbb?q=80&w=600', content: 'Our water projects serve over 20,000 people across rural districts. By installing solar pumps, we ensure a consistent supply of safe water while our mobile clinics address immediate health crises and preventive care.'}, 'static', 'water-health')">View Health Impact →</button>
+                </div>
+            </div>
+            <div class="card reveal">
+                <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?q=80&w=600" alt="Sustainability">
+                <div class="card-content">
+                    <h3>Sustainable Agriculture</h3>
+                    <p>Combatting food insecurity through climate-smart farming. We empower local farmers with drought-resistant seeds, advanced irrigation techniques, and direct access to fair-trade global markets.</p>
+                    <button class="btn-text" onclick="showModal({title: 'Sustainable Agriculture', date: 'Seasonal', image: 'https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?q=80&w=600', content: 'Sustainability means independence. We teach crop rotation and provide fair-trade certificates to farmers, allowing them to earn 40% more than traditional market rates.'}, 'static', 'sust-agri')">Explore Sustainability →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recent Blog Posts Section -->
+    <section id="recent-blogs" class="section container">
+        <div style="text-align: center; margin-bottom: 60px;">
+            <h2 class="reveal" style="font-size: 2.5rem; color: white;">Recent Stories & News</h2>
+            <div class="underline" style="margin: 15px auto;"></div>
+            <p style="max-width: 700px; margin: 0 auto; color: #94a3b8;">Stay updated with the latest news, success stories, and insights from the HopeRise Foundation. Discover how your support is making a tangible difference.</p>
+        </div>
+        <div class="grid" id="recent-blogs-container">
+            <!-- Latest 3 blog posts will be loaded here by JavaScript -->
+            <!-- Static fallback example (will be replaced by JS):
+            <div class="card reveal"><img src="https://images.unsplash.com/photo-1497493292307-31c376b6e479?q=80&w=600" alt="Blog Post"><div class="card-content"><small>October 24, 2023</small><h3>Why Community Matters</h3><p>Exploring the impact of local involvement in global initiatives.</p><button class="btn-text">Read More →</button></div></div>
+            -->
+        </div>
+    </section>
+
+    <!-- Our Work in Action Section (New) -->
+    <section id="work-in-action" class="section bg-light">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 60px;">
+                <h2 class="reveal" style="font-size: 2.5rem; color: white;">Our Work in Action</h2>
+                <div class="underline" style="margin: 15px auto;"></div>
+                <p style="max-width: 700px; margin: 0 auto; color: #94a3b8;">See the tangible difference your support makes. From vibrant classrooms to flourishing community gardens, every image tells a story of transformation and hope.</p>
+            </div>
+            <div class="grid">
+                <div class="card reveal">
+                    <img src="https://images.unsplash.com/photo-1590402494801-65f02c6762f0?q=80&w=600" class="parallax-img" data-parallax-speed="0.1" alt="Children Learning">
+                    <div class="card-content">
+                        <h3>Empowering Young Minds</h3>
+                        <p>Providing access to quality education, nurturing curiosity and talent in underserved communities.</p>
+                    </div>
+                </div>
+                <div class="card reveal">
+                    <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?q=80&w=600" class="parallax-img" data-parallax-speed="0.15" alt="Community Garden">
+                    <div class="card-content">
+                        <h3>Sustainable Community Gardens</h3>
+                        <p>Cultivating food security and economic independence through communal farming initiatives.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Testimonials -->
+    <section class="section container">
+        <div class="container">
+            <div class="testimonial-slider">
+                <div class="testimonial-track" id="testimonial-track">
+                    <div class="testimonial-item">
+                        <p>"The scholarship provided by HopeRise didn't just pay for my books; it gave me the confidence to pursue a degree in medicine. Today, I am the first doctor in my entire village, ready to give back to my people."</p>
+                        <strong>- Amina J. | Beneficiary & Medical Resident</strong>
+                    </div>
+                    <div class="testimonial-item">
+                        <p>"As a volunteer, I've seen firsthand how the clean water project transformed local health. The reduction in water-borne diseases was immediate, allowing children to stay in school and parents to return to work."</p>
+                        <strong>- Samuel K. | Field Coordinator</strong>
+                    </div>
+                    <div class="testimonial-item">
+                        <p>"We partnered with HopeRise for our sustainable farming initiative. Their technical expertise and genuine care for local culture ensured that our community took full ownership of the project's success."</p>
+                        <strong>- Michael R. | Community Leader</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Banner -->
+    <section class="section cta-banner">
+        <div class="container">
+            <div class="reveal">
+                <h2 style="font-size: 3.5rem; color: white; margin-bottom: 25px;">Be the Reason Someone Smiles Today</h2>
+                <p style="margin-bottom: 40px; font-size: 1.25rem; max-width: 800px; margin-left: auto; margin-right: auto;">Your contribution is the catalyst for real-world change. Join our network of donors and volunteers to help us scale our impact to new regions in need.</p>
+                <div style="display: flex; gap: 20px; justify-content: center;">
+                    <a href="donate.html" class="btn btn-primary" style="padding: 15px 40px;">Donate Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-info">
+                <a href="index.html" class="logo">
+                    <span class="main">HopeRise</span>
+                    <span class="sub">Foundation</span>
+                </a>
+                <p>&copy; 2023 HopeRise Foundation. All rights reserved.</p>
+            </div>
+            <div class="socials">
+                <a href="#">FB</a>
+                <a href="#">TW</a>
+                <a href="#">IG</a>
+            </div>
+            <div>
+                <a href="admin.html" style="color: #64748b; font-size: 0.8rem;">Admin Login</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTopBtn" title="Go to top">↑</button>
+
+    <!-- Blog Modal -->
+    <div id="blog-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <img id="modal-image" src="" alt="Blog Post">
+            <div class="modal-body">
+                <small id="modal-date"></small>
+                <h2 id="modal-title"></h2>
+                <div id="modal-text"></div>
+                
+                <div class="modal-messages">
+                    <h3>Community Messages</h3>
+                    <div id="modal-messages-list" class="message-list"></div>
+                    <form id="modal-message-form" class="modal-message-form">
+                        <input type="text" id="msg-name" placeholder="Your Name" required>
+                        <textarea id="msg-text" placeholder="Add a message or testimonial..." required></textarea>
+                        <button type="submit" class="btn btn-primary">Post Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

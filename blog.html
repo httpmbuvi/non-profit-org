@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | HopeRise Foundation</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav id="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="main">HopeRise</span>
+                <span class="sub">Foundation</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="programs.html">Programs</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="donate.html" class="btn-donate">Donate</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1>Latest News</h1>
+            <p>Updates from our projects around the world.</p>
+        </div>
+    </header>
+
+    <section class="section container">
+        <div class="search-container">
+            <input type="text" id="blog-search" class="search-input" placeholder="Search news by title...">
+        </div>
+        <div class="grid" id="blog-container">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1497493292307-31c376b6e479?q=80&w=600" alt="Blog">
+                <div class="card-content">
+                    <small>October 24, 2023</small>
+                    <h3>Why Community Matters</h3>
+                    <p>Exploring the impact of local involvement in global initiatives.</p>
+                        <button class="btn-text" onclick="showModal({title: 'Why Community Matters', date: 'October 24, 2023', image: 'https://images.unsplash.com/photo-1497493292307-31c376b6e479?q=80&w=600', content: 'Exploring the impact of local involvement in global initiatives.'})">Read More →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-info">
+                <a href="index.html" class="logo">Hope<span>Rise</span></a>
+                <p>&copy; 2023 HopeRise Foundation. All rights reserved.</p>
+            </div>
+            <div class="socials">
+                <a href="#">FB</a> <a href="#">TW</a> <a href="#">IG</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTopBtn" title="Go to top">↑</button>
+
+    <!-- Blog Modal -->
+    <div id="blog-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <img id="modal-image" src="" alt="Blog Post">
+            <div class="modal-body">
+                <small id="modal-date"></small>
+                <h2 id="modal-title"></h2>
+                <div id="modal-text"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

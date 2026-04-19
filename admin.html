@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | HopeRise</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body { background: #f1f5f9; }
+        .admin-login { max-width: 400px; margin: 100px auto; padding: 2rem; background: #fff; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .dashboard { display: none; display: flex; height: 100vh; }
+        .sidebar { width: 250px; background: #1e293b; color: #fff; padding: 2rem; }
+        .main-content { flex: 1; padding: 2rem; overflow-y: auto; }
+        .upload-preview, .blog-upload-preview { width: 100%; max-height: 200px; object-fit: cover; margin: 1rem 0; border-radius: 4px; display: none; }
+    </style>
+</head>
+<body>
+
+    <!-- Login Section -->
+    <div id="login-section" class="admin-login">
+        <h2>Admin Login</h2>
+        <form id="admin-login-form">
+            <input type="text" id="username" placeholder="Username" required>
+            <input type="password" id="password" placeholder="Password" required>
+            <button type="submit" class="btn btn-primary w-100">Login</button>
+        </form>
+    </div>
+
+    <!-- Dashboard Section -->
+    <div id="admin-dashboard" class="dashboard" style="display: none;">
+        <aside class="sidebar">
+            <h3>HopeRise Admin</h3>
+            <ul style="list-style: none; margin-top: 2rem;">
+                <li style="margin-bottom: 1rem;"><a href="admin.html" style="color: white; text-decoration: none;">Dashboard</a></li>
+                <li style="margin-bottom: 1rem;"><a href="index.html" style="color: #94a3b8; text-decoration: none;">View Site</a></li>
+                <li style="margin-bottom: 1rem;"><a href="#" onclick="logout()" style="color: #ef4444;">Logout</a></li>
+            </ul>
+        </aside>
+        
+        <main class="main-content">
+            <header style="display: flex; justify-content: space-between; margin-bottom: 2rem;">
+                <h1>Add New Project</h1>
+            </header>
+
+            <div class="card" style="max-width: 600px; padding: 2rem;">
+                <form id="add-project-form">
+                    <div class="form-group">
+                        <label>Project Title</label>
+                        <input type="text" id="proj-title" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Description</label>
+                        <textarea id="proj-desc" rows="4" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>Full Content (for Read More)</label>
+                        <textarea id="proj-full" rows="4" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>Project Image</label>
+                        <input type="file" id="proj-image" accept="image/*" required>
+                        <img id="image-preview" class="upload-preview" src="" alt="Preview">
+                    </div>
+                    <button type="submit" class="btn btn-primary">Publish Project</button>
+                </form>
+            </div>
+
+            <div class="card" style="max-width: 600px; padding: 2rem; margin-top: 2rem;">
+                <h2>Add New Blog Post</h2>
+                <form id="add-blog-form">
+                    <div class="form-group">
+                        <label>Blog Title</label>
+                        <input type="text" id="blog-title" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Content</label>
+                        <textarea id="blog-content" rows="4" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>Blog Image</label>
+                        <input type="file" id="blog-image" accept="image/*" required>
+                        <img id="blog-image-preview" class="blog-upload-preview" src="" alt="Preview">
+                    </div>
+                    <button type="submit" class="btn btn-secondary">Publish Blog</button>
+                </form>
+            </div>
+
+            <div style="margin-top: 3rem; display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+                <div>
+                    <h2>Live Projects</h2>
+                    <div id="admin-project-list" class="grid" style="grid-template-columns: 1fr;"></div>
+                </div>
+                <div>
+                    <h2>Live Blogs</h2>
+                    <div id="admin-blog-list" class="grid" style="grid-template-columns: 1fr;"></div>
+                </div>
+            </div>
+
+            <div style="margin-top: 3rem;">
+                <h2>Community Messages</h2>
+                <div id="admin-message-list" style="margin-top: 1rem;"></div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        // Generic image preview function
+        function handlePreview(inputElement, previewElementId) {
+            inputElement.addEventListener('change', function(e) {
+            const reader = new FileReader();
+            reader.onload = function() {
+                const preview = document.getElementById(previewElementId);
+                preview.src = reader.result;
+                preview.style.display = 'block';
+            }
+            if (e.target.files[0]) reader.readAsDataURL(e.target.files[0]);
+            });
+        }
+
+        handlePreview(document.getElementById('proj-image'), 'image-preview');
+        handlePreview(document.getElementById('blog-image'), 'blog-image-preview');
+
+        function logout() {
+            sessionStorage.removeItem('isAdmin');
+            location.reload();
+        }
+
+        // Check session
+        if(sessionStorage.getItem('isAdmin')) {
+            document.getElementById('login-section').style.display = 'none';
+            document.getElementById('admin-dashboard').style.display = 'flex';
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
